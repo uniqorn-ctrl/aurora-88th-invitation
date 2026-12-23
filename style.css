@@ -160,7 +160,7 @@
 .cover-title{top:25%;font:600 clamp(28px,6vw,38px) Cinzel,serif;letter-spacing:.14em}
 .cover-subtitle{top:37%;font:italic 14px "Playfair Display",serif;color:#8f6c3e}
 .cover-invite{bottom:12%;color:#8f6c3e;font-size:9px;letter-spacing:.2em;text-transform:uppercase}
-.wax-seal{position:absolute;left:50%;top:64%;width:58px;height:58px;display:grid;place-items:center;transform:translateX(-50%);border:2px solid #dda976;border-radius:50%;background:radial-gradient(circle at 35% 30%,#a9484e,#70202e 70%);color:#f6d79a;box-shadow:0 4px 8px #35101955,inset 0 0 0 4px #792b37}
+.wax-seal{position:absolute;left:50%;top:64%;width:clamp(46px,18%,58px);aspect-ratio:1;display:grid;place-items:center;transform:translateX(-50%);border:2px solid #dda976;border-radius:50%;background:radial-gradient(circle at 35% 30%,#a9484e,#70202e 70%);color:#f6d79a;box-shadow:0 4px 8px #35101955,inset 0 0 0 4px #792b37}
 .wax-seal span{font:20px Cinzel,serif}
 .opening-screen.is-opening .card-front{transform:rotateY(-155deg)}
 .opening-screen.is-opening .inside-border{opacity:1;transform:translateY(0)}
